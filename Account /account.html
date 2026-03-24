@@ -22,18 +22,39 @@
   </header>
   <main>
     
-    <div class="o">
-      <div class="ord"><p>ORDER</p></div>
-      <div class="ord"><p>WISHLIST</p></div>
+    <div class="item-card">
+      <button class="card"><p>ORDER</p></button>
+      <button class="card"><p>WISHLIST</p></button>
     </div>
-  <div class="set">
-    <h2>SETTING</h2>
+  <div class="setting">
+<div class="set">
+    <h2>Account Settings</h2>
     <ul>
-      <li>Premium</li>
-      <li>Language</li>
-      <li>Theme</li>
-      <li>helpcenter</li>
+      <li onclick="toggleDetail('lang-info')">
+        <span>🌐 Language</span>
+        <div id="lang-info" class="detail-content">English (India)</div>
+      </li>
+
+      <li onclick="toggleDetail('help-info')">
+        <span>🎧 Help Center</span>
+        <div id="help-info" class="detail-content">
+          Email: support@onlinestore.com<br>
+          Phone: +91 98765 43210
+        </div>
+      </li>
+
+      <li onclick="toggleDetail('order-info')">
+        <span>📦 Order History</span>
+        <div id="order-info" class="detail-content">
+          <div id="order-list-container">
+            <p style="color: #999; font-style: italic;">No recent orders found.</p>
+          </div>
+        </div>
+      </li>
+
     </ul>
+</div>
+
   </div>
   </main>
   <footer>
@@ -41,6 +62,6 @@
     <p class="contect"><b>Email:abc@gmail.com<br>All rights are reserved @onlinestore</b></p>
   </div>
 </footer>
-<script type="text/javascript" src="main.js"></script>
+<script src="/Account /ac.js"></script>
 </body>
 </html>
