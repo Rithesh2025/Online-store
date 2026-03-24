@@ -38,7 +38,9 @@ nav a img{
   width: 100%;
   height: 810px;
 }
-
+#cart-wrapper{
+  margin: 10px;
+}
 
 
 footer{
