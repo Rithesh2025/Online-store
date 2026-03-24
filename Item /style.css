@@ -1,0 +1,96 @@
+header{
+  background-color:#000;
+  padding:0;
+  margin: 0;
+  padding-bottom: 10px;
+  height :80px;
+}
+body{
+  background-color: white;
+  padding: 0px;
+  margin:0px;
+}
+header .head{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white ;
+  padding: 30px;
+}
+nav a{
+  margin-left: 2em;
+  text-decoration: none;
+}
+nav a img{
+  width:40px;
+  height:40px;
+}
+main{
+padding-top: 10px;
+}
+.item {
+  display:grid;
+  justify-content:space-around;
+  grid-template-columns: repeat(2,1fr);
+  padding:25px;
+}
+.item-card{
+  display: flex;
+  border:1px solid;
+  border-radius: 7px;
+  width:200px;
+  height:120px;
+  padding:10px;
+  box-shadow: 0px 0px 5px slategrey;
+  margin-bottom: 7px;
+}
+img {
+  width: 100px;
+  height: 110px;
+  
+}
+.item-name {
+  margin-left:30px;
+  justify-content:space space-between;
+  text-align: center;
+  height :110px;
+  padding: 0px;
+}
+.item p{
+  font-size:10px;
+}
+.item button{
+  background-color: limegreen;
+  color : white;
+  border: 0 solid black;
+  border-radius:15px;
+}
+.back {
+  text-align: center;
+}
+.b{
+  border: 0px solid ;
+  border-radius: 30px;
+  font-size: 20px;
+  padding: 10px;
+  box-shadow: 0 0 5px whitesmoke;
+}
+
+footer{
+
+  padding-bottom: 20px;
+}
+.footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #000;
+  color: white;
+  background-color: #000;
+  margin-bottom: 0px;
+  height: 80px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
